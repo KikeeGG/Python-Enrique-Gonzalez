@@ -1,3 +1,3 @@
-# Python-para-Xlon
-Repositorio creado con mucho amor
-LA LIBRERÍA MS IMPORTANTE DE PYTHON ES "NUMPY"
+# Python
+Ejercicios realizados y su teoría correspondiente.
+PYTHON FUNCIONA MEJOR CON LIBRERIAS, COMO "NUMPY"
